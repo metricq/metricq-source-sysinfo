@@ -14,7 +14,7 @@ setup(
     install_requires=[
         "click",
         "click_log",
-        "metricq ~= 5.3",
+        "metricq ~= 6.0",
         "psutil",
     ],
     use_scm_version=True,
