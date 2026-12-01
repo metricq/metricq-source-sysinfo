@@ -12,9 +12,7 @@ setup(
       metricq-source-sysinfo=metricq_source_sysinfo:run
       """,
     install_requires=[
-        "click",
-        "click_log",
-        "metricq ~= 5.3",
+        "metricq[cli] ~= 6.0",
         "psutil",
     ],
     use_scm_version=True,
